@@ -1,59 +1,64 @@
 <div align="center">
-  
-# PRESCRIPTO 👨‍⚕️🏥🤒
+
+# PRESCRIPTO - Commercial Hospital & Healthcare Platform 🏥👨‍⚕️
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-4F46E5?style=for-the-badge&logo=vercel&logoColor=white)](https://hospital-services-to7h.vercel.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Ommii98/Hospital__services-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ommii98/Hospital_services)
+
 </div>
 
-This full stack appointment booking system can be used by a doctor or a hospital. Because in this project I have created 3 level of authentication. 1st one is for Patients, so that patient can login on the website, book appointment with doctor and manage the booked appointment. 2nd one is doctor login, so that doctor can login and check the appointment and their earning. Doctor can update their profile also from dashboard. 3rd one is Admin Dashboard where admin can manages the appointment and admin can also manage the doctor profile.
+## 🌐 Live Website Deployment
+
+- **Commercial Hospital Platform (Patient Portal)** 👉 [https://hospital-services-to7h.vercel.app/](https://hospital-services-to7h.vercel.app/)
+- **Admin & Doctor Dashboard** 👉 [https://github.com/Ommii98/Hospital_services](https://github.com/Ommii98/Hospital_services)
 
 <br/><hr/><br/>
 
-<div align="center">
+## 🌟 Key Features
 
-## LIVE - DEMO 🌐
-  
-**UI** 👉 [LINK](https://prescripto-frontend-lovat.vercel.app)
+### 1. Commercial Hospital Website
+- **Full-Screen Hero Banner**: Animated hero section with 24/7 Emergency trauma hotlines and live search.
+- **14 Medical Departments**: Cardiology, Neurology, Orthopedics, Gastroenterology, Pediatrics, Gynecology, Dermatology, Emergency & Trauma, ICU, Radiology, Pathology, etc.
+- **12 Core Hospital Services**: 24/7 Emergency, Level-III NICU, 3T MRI Imaging, Automated Pathology Lab, Modular Operation Theatres, Cardiac Mobile ICU Ambulance, 24/7 Pharmacy, and Dialysis Unit.
+- **6 Health Packages**: Essential Checkup, Executive Care, Cardiac Wellness, Women's Total Wellness, Diabetes Care, Senior Citizen Package with included test breakdowns and prices.
+- **Infrastructure Gallery & Lightbox**: High-resolution facility photos with filter tags and modal image preview.
+- **Health News & Medical Blogs**: Health advice and medical breakthrough articles authored by senior specialists.
+- **Class-Based Dark Mode**: Complete dark/light theme toggle.
+- **Full Mobile & Tablet Responsiveness**: Adaptive layouts, swipeable slot pickers, and slide-over navigation drawer.
 
-**Admin Dashboard** 👉 [LINK](https://prescripto-admin-beta.vercel.app)
-</div>
+### 2. Patient Portal
+- **Authentication**: JWT-based login and registration.
+- **Specialist Booking**: Real-time slot availability calendar and instant booking.
+- **My Appointments**: Simulated online credit card checkout (Stripe & Razorpay), status tracking, and appointment cancellation.
+- **Profile Management**: Profile picture upload, contact info, and address management.
+
+### 3. Doctor Dashboard
+- **Analytics & Earnings**: Practice earnings counters and interactive SVG revenue growth charts.
+- **Consultation Management**: Real-time appointment list with one-click **Complete** or **Cancel** actions.
+- **Availability Toggle**: Instant practice availability toggling.
+
+### 4. Admin Dashboard
+- **System Overview**: Total doctors, patients, appointments, and hospital analytics.
+- **Doctor CRUD**: Add new medical practitioners with picture uploads, qualifications, fees, and clinic addresses.
+- **Global Audit Logs**: Comprehensive appointment oversight and status management.
 
 <br/><hr/><br/>
 
-<div align="center">
+## 🛠️ Technology Stack
 
-# User Dashboard 👤:
-![UI](https://github.com/user-attachments/assets/f953ae81-7cc8-4b6b-8101-c3aa47d0aada)
+- **Frontend**: React.js (Vite), Tailwind CSS, React Router DOM, Axios, React Toastify.
+- **Backend**: Node.js, Express.js, JWT Authentication, Multer, Cloudinary, Helmet, Rate Limiter.
+- **Database**: MongoDB & Mongoose.
 
-<br /><hr /><br />
+<br/><hr/><br/>
 
-# Doctor Panel 🧑‍⚕️:
-![doctor-panel](https://github.com/user-attachments/assets/ed488e0a-a61a-4cb1-b95a-f19b9135f9b2)
+## 👤 Author
 
-<br /><hr /><br />
+- **Hariom Vishwakarma** - [@Ommii98](https://github.com/Ommii98)
+- GitHub Repository: [https://github.com/Ommii98/Hospital_services](https://github.com/Ommii98/Hospital_services)
 
-# Admin Panel 🎯:
-![admin-panel](https://github.com/user-attachments/assets/5479b3c0-0663-41ec-9fe2-17434249155c)
+<br/><hr/><br/>
 
-</div>
+## 📝 License
 
-<br /><hr /><br />
-
-## Author :black_nib:
-- _[NIYIBIZI Elysée](https://linktr.ee/niyibizi_elysee)👨🏿‍💻 | [Github](https://github.com/elyse502) | [Linkedin](https://www.linkedin.com/in/niyibizi-elys%C3%A9e/) | [Twitter](https://twitter.com/Niyibizi_Elyse)._
-
-<!--I'm [Elysée NIYIBIZI](https://elyseeniyibizi.me/) 👋
-
-A **super passionate** Rwandan **software engineer** 🤗 And a true cheese 🧀 & chocolate 🍫 lover! 😋 You can reach me at _hi {[AT]} elyseeniyibizi [{D0T}] me_ -->
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niyibizi-elys%C3%A9e/) [![@phenrysay](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Niyibizi_Elyse) [![pH-7](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elyse502)
-
-<br /><hr /><br />
-
-## License 📝
-
-This project is distributed under [MIT license](https://github.com/elyse502/prescripto/blob/main/LICENSE). Enjoy! 🎉
-
-<br /><br />
-
-
-
-
+Distributed under the [MIT License](LICENSE).
